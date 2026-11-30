@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "week": "2026-W49",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T19:11:30.501029+00:00",
+  "run_id": "51c7484e-6c7d-4de1-a69d-1933a97deaa0",
+  "model": "claude-opus-5",
+  "prompt_version": "digest-v1.1-2026-09",
+  "calibration_break": null,
+  "lead": "No gated score or law changes in this run.",
+  "items": [],
+  "changes": []
+}
