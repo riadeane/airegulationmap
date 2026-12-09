@@ -33,7 +33,7 @@ httpx==0.28.1
     # via -r requirements.in
 httpx2==2.13.1
     # via anthropic
-idna==3.20
+idna==3.21
     # via
     #   -r requirements.in
     #   anyio
